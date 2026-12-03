@@ -443,8 +443,8 @@
     }
   ],
   "theme": "vercel-geist",
-  "ui_font": "Geist",
-  "font": "Geist Mono",
+  "ui_font": "SF Pro",
+  "font": "SF Mono",
   "font_size": 14,
   "font_weight": 400,
   "terminal_opacity": 1

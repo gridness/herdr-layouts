@@ -1,6 +1,6 @@
 # Vercel for Herdr
 
-Vercel is a pure-neutral dark workspace combining Geist typography, crisp hairlines, and Vercel blue focus accents with Herdr 0.1.19's unified sheet architecture. Active tabs flow directly into an elevated `#161616` sheet over a `#0a0a0a` chrome frame, with Spaces and Agents on the left, terminals in the center, and bare Files and Changes panels available on the right.
+Vercel is a pure-neutral dark workspace combining Apple's SF Pro / SF Mono typography, crisp hairlines, and Vercel blue focus accents with Herdr 0.1.19's unified sheet architecture. Active tabs flow directly into an elevated `#161616` sheet over a `#0a0a0a` chrome frame, with Spaces and Agents on the left, terminals in the center, and bare Files and Changes panels available on the right.
 
 ![Vercel layout with two split terminals and an optional gradient background](preview.png)
 
@@ -8,7 +8,7 @@ Vercel is a pure-neutral dark workspace combining Geist typography, crisp hairli
 
 - A `268 px` sidebar on a `#0a0a0a` chrome frame, with a `46 px` top bar, **Search or run** trigger, Spaces and Agents lists separated by a resizable `1 px` `#262626` divider (`#60a6fa` on hover/drag), and a compact `32 px` footer for machine switching and Settings.
 - A `46 px` tab strip where the `35 px` active tab (`#161616` with `9 px` concave feet) merges seamlessly into the rounded terminal sheet below and adapts to full-screen `program_background` colors. Includes the `+` new-tab menu and responsive **Files** and **Changes** buttons.
-- A unified `#161616` terminal sheet (`11 px` rounded corners cut against `#0a0a0a`, `8 px` outer right/bottom margins, and an `8 px` left margin when the sidebar is hidden) with a `32 px` pane header showing the running program, folder, and git branch (`folder · branch`). Split panes are separated by a `1 px` `#262626` hairline, use a `1 px` `#60a6fa` focus border (`focus_lone: false`), and fade unfocused splits with a `0.15` veil. Terminal text is `14 px` Geist Mono (`400`) with `[6, 18]` padding; the rest of the interface uses Geist.
+- A unified `#161616` terminal sheet (`11 px` rounded corners cut against `#0a0a0a`, `8 px` outer right/bottom margins, and an `8 px` left margin when the sidebar is hidden) with a `32 px` pane header showing the running program, folder, and git branch (`folder · branch`). Split panes are separated by a `1 px` `#262626` hairline, use a `1 px` `#60a6fa` focus border (`focus_lone: false`), and fade unfocused splits with a `0.15` veil. Terminal text is `14 px` SF Mono (`400`) with `[6, 18]` padding; the rest of the interface uses SF Pro.
 - Bare **Files** and **Changes** panels (`368 px` wide when opened, resizable `280–900 px`) sharing the sheet with a `1 px` `#262626` divider.
 - No bottom status row: live agent counts and `Needs you` counters sit directly in the **Agents** heading.
 
@@ -32,6 +32,6 @@ Vercel is a pure-neutral dark workspace combining Geist typography, crisp hairli
 
 ## Done when
 
-- Switching to **Vercel** shows the `#0a0a0a` chrome / `#161616` elevated sheet contrast, connected active tab with smooth concave feet, Geist fonts, and `#60a6fa` split focus border in both system appearances.
+- Switching to **Vercel** shows the `#0a0a0a` chrome / `#161616` elevated sheet contrast, connected active tab with smooth concave feet, SF Pro / SF Mono fonts, and `#60a6fa` split focus border in both system appearances.
 - **Settings › Look** exposes **Pane gaps**, **Sidebar button**, **Space marks**, and **Helpers**, and each option updates the layout cleanly.
 - Tabs, split panes, bare **Files**, and bare **Changes** work through standard Herdr controls with zero errors in `herdr-app status`.
